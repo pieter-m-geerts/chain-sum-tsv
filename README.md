@@ -1,0 +1,1 @@
+Reads TLS certificate chain and checksum manifest targets from a TOML config, flushing line-buffered TSV rows directly to stdout.
